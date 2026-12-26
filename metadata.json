@@ -1,0 +1,6 @@
+{
+  "name": "Apprendre le crochet : la liste des tutos et patrons EasyCrochetCorner",
+  "description": "Tous les tutos, patrons et guides d'EasyCrochetCorner pour débuter le crochet, classés par thème : amigurumis, points de base, accessoires et Noël.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
